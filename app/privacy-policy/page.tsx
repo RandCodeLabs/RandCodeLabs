@@ -85,8 +85,8 @@ export default function PrivacyPolicy() {
             <p className="text-gray-600">
               If you have any questions regarding privacy while using the Application, or have questions 
               about the practices, please contact the Service Provider via email at{' '}
-              <a href="mailto:tjrando2@gmail.com" className="text-indigo-600 hover:text-indigo-800 transition-colors">
-                tjrando2@gmail.com
+              <a href="mailto:randcodelabs@gmail.com" className="text-indigo-600 hover:text-indigo-800 transition-colors">
+                randcodelabs@gmail.com
               </a>
             </p>
           </section>

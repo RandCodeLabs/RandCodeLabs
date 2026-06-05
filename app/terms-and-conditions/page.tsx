@@ -88,9 +88,9 @@ export default function TermsAndConditions() {
             <p className="text-gray-600">
               If you have any questions or suggestions about the Terms and Conditions, please contact the 
               Service Provider at{' '}
-              <a href="mailto:tjrando2@gmail.com" 
+              <a href="mailto:randcodelabs@gmail.com" 
                  className="text-indigo-600 hover:text-indigo-800 transition-colors">
-                tjrando2@gmail.com
+                randcodelabs@gmail.com
               </a>
             </p>
           </section>
