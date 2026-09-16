@@ -67,7 +67,15 @@ export default function TermsAndConditions() {
             </p>
             <p className="text-gray-600">
               You agree not to use any Application to store or transmit content that is illegal, harmful,
-              harassing, defamatory, or otherwise objectionable.
+              harassing, defamatory, or otherwise objectionable. The Service Provider has zero tolerance
+              for such content or for abusive users.
+            </p>
+            <p className="text-gray-600">
+              Applications that include messaging, chat, or other features for communicating with other
+              users let you report objectionable content and block abusive users directly within the
+              Application. The Service Provider may remove any content, and may suspend or terminate the
+              account of any user, that violates this policy, at its sole discretion and without prior
+              notice.
             </p>
           </section>
 
@@ -172,7 +180,7 @@ export default function TermsAndConditions() {
               constitutes your acceptance of the updated terms.
             </p>
             <p className="text-sm text-gray-500 italic">
-              These terms and conditions are effective as of 2026-06-05
+              These terms and conditions are effective as of 2026-09-16
             </p>
           </section>
 
