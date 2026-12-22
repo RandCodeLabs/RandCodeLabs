@@ -57,6 +57,48 @@ export default function TermsAndConditions() {
 
           <section className="space-y-4">
             <h2 className="text-2xl font-semibold text-indigo-600">
+              Finale Pass (Finale Picks)
+            </h2>
+            <p className="text-gray-600">
+              The Finale Pass is an optional yearly subscription in Finale Picks, formerly
+              Mirrorball Picks. It covers every show in the app. You can play for free without it.
+            </p>
+            <p className="text-gray-600">
+              <strong>What it includes.</strong> The app&apos;s Finale Pass screen lists the current
+              benefits. They may change as shows and features are added or removed.
+            </p>
+            <p className="text-gray-600">
+              <strong>Price and billing.</strong> The price is shown in the app before you buy.
+              Payment is charged to your Apple or Google account when you confirm the purchase. The
+              Pass lasts one year and renews automatically each year at the current price for your
+              subscription, unless you cancel at least 24 hours before the year ends. If the price
+              of your subscription changes, Apple or Google will tell you beforehand and ask for
+              your agreement where required.
+            </p>
+            <p className="text-gray-600">
+              <strong>Cancelling.</strong> Cancel any time in your App Store or Google Play
+              subscription settings. You keep the Pass until the end of the year you paid for.
+              Deleting the app or your account does not cancel the subscription.
+            </p>
+            <p className="text-gray-600">
+              <strong>Refunds.</strong> Apple and Google handle refunds under their own policies. If
+              your purchase is refunded, the Pass ends right away.
+            </p>
+            <p className="text-gray-600">
+              <strong>When a Pass ends.</strong> You keep your account, picks and the leagues you
+              are already in, but the free limits apply again. A league you upgraded to a Premium
+              League stays Premium until that season ends.
+            </p>
+            <p className="text-gray-600">
+              <strong>Lifetime access.</strong> If you bought the Mirrorball Pass for Season 35, or
+              were given lifetime access, you have the Finale Pass at no further cost for as long as
+              Finale Picks is offered. Lifetime access belongs to your account and cannot be sold or
+              transferred.
+            </p>
+          </section>
+
+          <section className="space-y-4">
+            <h2 className="text-2xl font-semibold text-indigo-600">
               User Content
             </h2>
             <p className="text-gray-600">
@@ -180,7 +222,7 @@ export default function TermsAndConditions() {
               constitutes your acceptance of the updated terms.
             </p>
             <p className="text-sm text-gray-500 italic">
-              These terms and conditions are effective as of 2026-09-16
+              These terms and conditions are effective as of 2026-12-22
             </p>
           </section>
 
